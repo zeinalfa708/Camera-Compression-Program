@@ -1,4 +1,4 @@
-# Camera-Compression-Program
+# Camera-Compression-Program (CCP)
 a python program that does compression to your camera photos and videos!
 
 ## Features
